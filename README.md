@@ -1,6 +1,5 @@
-
 # 🛡️ PhishGuard
-### AI-Powered Phishing Email Detection System
+### AI-Powered Phishing Email Detection System using Machine Learning and URL Analysis
 
 PhishGuard is a Machine Learning-based cybersecurity
 application designed to identify potentially phishing emails
