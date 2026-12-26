@@ -1,0 +1,88 @@
+
+/* ===== PHISHGUARD THEME ===== */
+
+.stApp {
+    background-color: #080B09;
+    color: #E8F5EC;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content */
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Main headings */
+
+h1, h2, h3 {
+    color: #F0FFF4 !important;
+    font-weight: 700 !important;
+}
+
+/* Paragraphs */
+
+p, label, .stMarkdown {
+    color: #C4D5C9;
+}
+
+/* Input area */
+
+.stTextArea textarea {
+    background-color: #111713 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #263B2E !important;
+    border-radius: 12px !important;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background-color: #20C879 !important;
+    color: #06110A !important;
+    border: none !important;
+    border-radius: 9px !important;
+    font-weight: 700 !important;
+    padding: 0.65rem 1rem !important;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #16A765 !important;
+    color: white !important;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: #111713;
+    border: 1px solid #263B2E;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+/* Success messages */
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Divider */
+
+hr {
+    border-color: #263B2E !important;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #0D120F;
+}
+
+/* Footer */
+
+footer {
+    visibility: hidden;
+}
